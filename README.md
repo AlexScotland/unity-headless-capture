@@ -4,7 +4,7 @@
 License acquisition (Google-auth accounts included), virtual display, play-mode frame
 recording, and GIF assembly — packaged as a skill any agent can load.
 
-![driving](https://raw.githubusercontent.com/AlexScotland/Rideshare/feat/visual-feedback-loop/rideshare-drive.gif)
+![driving](assets/drive.gif)
 
 *The GIF above was captured end-to-end by an agent on a headless container: editor
 licensed itself, opened the scene, entered play mode, drove the car with synthetic
