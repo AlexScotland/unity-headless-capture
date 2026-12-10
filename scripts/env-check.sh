@@ -10,7 +10,9 @@ fi
 EDITOR_DIR=${1:-}
 [ -z "$EDITOR_DIR" ] && for d in /workspace/unity/editor /Applications/Unity/Hub/Editor/*/Contents; do [ -x "$d/Editor/Unity" ] || [ -x "$d/Unity" ] && EDITOR_DIR=$d && break; done
 echo "editor: ${EDITOR_DIR:-<not found>}"
-echo "unity cli: $(command -v unity || echo '<not installed: curl -s https://unity.com/install.sh | bash>')"
-echo "auth: $(timeout 20 unity auth status 2>/dev/null | head -1)"
+CLI=$(command -v unity || true)
+[ -z "$CLI" ] && for d in /workspace/unity/unity-cli/bin "$HOME/.local/bin"; do [ -x "$d/unity" ] && CLI=$d/unity && break; done
+echo "unity cli: ${CLI:-<not installed: curl -s https://unity.com/install.sh | bash>}"
+echo "auth: $(timeout 20 ${CLI:-unity} auth status 2>/dev/null | head -1)"
 echo "entitlements: $(timeout 20 "$EDITOR_DIR/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client" --showEntitlements 2>/dev/null | head -2 | tr '\n' ' ')"
 echo "xvfb :99: $(pgrep -f 'Xvfb :99' >/dev/null && echo up || echo down)"
