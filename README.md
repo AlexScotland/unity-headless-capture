@@ -37,7 +37,7 @@ one runbook, so the next agent spends minutes, not hours.
 
 **DSH:** clone into the skills directory and it appears in the agent's catalog:
 ```bash
-git clone https://github.com/AlexScotland/dsh-skill-unity-headless-capture ~/.dsh/skills/unity-headless-capture
+git clone https://github.com/AlexScotland/unity-headless-capture ~/.dsh/skills/unity-headless-capture
 ```
 
 **Claude Code / other Agent-Skills harnesses:** `SKILL.md` uses the standard

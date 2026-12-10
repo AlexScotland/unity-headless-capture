@@ -1,7 +1,7 @@
 ---
 name: unity-headless-capture
 description: Run a Unity project headlessly on Linux and capture it visually - license acquisition (incl. Google-auth sign-in), virtual display, play-mode frame recording, GIF assembly. Use when an agent must see/record a Unity game without a human at a GUI.
-homepage: https://github.com/AlexScotland/dsh-skill-unity-headless-capture
+homepage: https://github.com/AlexScotland/unity-headless-capture
 ---
 
 # Unity headless capture
